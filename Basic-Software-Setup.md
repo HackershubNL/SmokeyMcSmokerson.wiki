@@ -77,7 +77,7 @@ Edit the file using nano:
 Paste your `Auth code` and the `auth section` and enter your Pi's IP or hostname in the `server section`.
 
 Optional:  
-The determines to run in simulated mode by detecting the platform. If you have not connected the sensors and fan(s) but do want to run it in simulated mode, you will need to make the following change:  
+The controller determines whether to run in simulated mode by detecting the platform. I.e. if it is not a Raspberry Pi, run in simulated mode. If you have not connected the sensors and fan(s) but do want to run it in simulated mode, you will need to make the following change:  
 Edit `temperature_controller.py`, change line 10 `simulated_mode = False` to `simulated_mode = True`, so it looks like:
 ```
 import time
