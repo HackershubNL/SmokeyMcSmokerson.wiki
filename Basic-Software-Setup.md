@@ -51,7 +51,7 @@ Install the prerequisites and Blynk server:
 This will install the Blynk server as a system service so as soon as the Pi boots, it will start the server.  
 The Blynk server its default credentials are:
 ```
-Username: admin@blynk.cc
+Username: admin@smokey.test
 Password: admin
 ```
 Also here it is advisable to change these, to do this, open up a browser an go to: `https://[your raspberry ip or hostname]:9443` accept the certificate warning and under the `Users` section click the admin account and change the password.
