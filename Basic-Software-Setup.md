@@ -68,8 +68,7 @@ Lastly, you will need to get the Authorization code from the app. Having the Smo
 
 # Step 4 - Final Controller Setup
 
-Go to the `SmokeyMcSmokerson/Software/Controller/smokey_mc_smokerson` directory and create a copy of the sample configuration file:
-`cp sample_config.json config.json`
+Go to the `SmokeyMcSmokerson/Software/Controller/smokey_mc_smokerson` directory.
 
 Edit the file using nano:
 `nano config.json`
@@ -99,8 +98,13 @@ except:
 
 In the Blynk App, press the play button, top right of the screen. (If you don't do this, the menu will not be pushed to the app)
 
-Start the controller with:  
-`python smokey_mc_smokerson.py`
+On boot the Smokey service will start automatically and you can stop and start the service manually with:
+
+```
+sudo service smokey_service stop
+and
+sudo service smokey_service start
+```
 
 The app will display a notification that it has received a new menu from the controller and that's it.
 
